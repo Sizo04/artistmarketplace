@@ -1,0 +1,26 @@
+import { populateArtistsOptions } from "./src/pages/landingPage/landingPage.js";
+
+function handleRouting() {
+  const hash = location.hash ? location.hash.slice(1) : "landing";
+
+  const pages = document.querySelectorAll(".page");
+  pages.forEach((page) => {
+    if (page.id === hash) {
+      page.style.display = "block";
+    } else {
+      page.style.display = "none";
+    }
+  });
+
+  switch (hash) {
+    case "landing":
+      populateArtistsOptions();
+      break;
+
+    default:
+      break;
+  }
+}
+
+window.addEventListener("hashchange", handleRouting);
+window.addEventListener("load", handleRouting);
