@@ -11,6 +11,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="/src/pages/visitorPage/visitorPage.css" />
     <script type="module" src="script.js"></script>
   </head>
   <body>
@@ -28,7 +29,7 @@
               <h2>Join as Artist</h2>
               <select id="artist"></select>
             </div>
-            <a href="#artists">
+            <a href="#visitor">
               <div class="bottom">
                 <h2>Join as Visitor</h2>
               </div>
@@ -37,8 +38,19 @@
         </main>
       </div>
     </section>
-    <section class="page" id="artists">
-      <h1>asdasdasdasdasd</h1>
+    <section class="page" id="visitor">
+      <div class="container">
+        <header>
+          <aside>
+            <img src="/images/Logo.png" alt="logo" />
+            <p>Street ARTists</p>
+          </aside>
+          <button>
+            <img src="./images/ant-design_home-filled.png" alt="" />
+          </button>
+        </header>
+        <main id="visitorCards"></main>
+      </div>
     </section>
   </body>
 </html>

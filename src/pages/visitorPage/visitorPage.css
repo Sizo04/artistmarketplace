@@ -1,0 +1,47 @@
+#visitor aside {
+  display: flex;
+  align-items: center;
+}
+
+#visitor aside img {
+  max-width: 104px;
+}
+
+#visitor header {
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+#visitor header button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.art-card {
+  max-width: 100%;
+  display: flex;
+  flex-direction: column-reverse;
+  font-family: "Roboto", sans-serif;
+}
+
+.artist-name {
+  font-family: "Reenie Beanie", cursive;
+}
+
+.art-card .card-text {
+  padding: 0.5em 1em;
+}
+
+.art-card .title {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 100;
+}
+
+.art-card .description {
+  margin-top: 0.5em;
+  text-align: left;
+}

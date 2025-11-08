@@ -1,4 +1,5 @@
 import { populateArtistsOptions } from "./src/pages/landingPage/landingPage.js";
+import { initVisitorListing } from "./src/pages/visitorPage/visitorPage.js";
 
 function handleRouting() {
   const hash = location.hash ? location.hash.slice(1) : "landing";
@@ -16,7 +17,8 @@ function handleRouting() {
     case "landing":
       populateArtistsOptions();
       break;
-
+    case "visitor":
+      initVisitorListing();
     default:
       break;
   }
