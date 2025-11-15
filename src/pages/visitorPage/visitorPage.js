@@ -1,8 +1,14 @@
 import { items } from "../../../data/data.js";
+import { populateArtistsOptions } from "../landingPage/landingPage.js";
+import { handleMenu } from "./settingsFilter/settingsFilter.js";
 
 const visitorContiner = document.querySelector("#visitorCards");
+const settingsButton = document.querySelector("#settingsButton");
+const settingsMenu = document.querySelector("#settingsMenu");
 
-function renderCards({ image, title, artist, price, description }) {
+const publishedItems = items.filter((item) => item.isPublished);
+
+export function renderCards({ image, title, artist, price, description }) {
   const card = document.createElement("div");
   const images = document.createElement("img");
   const img = image;
@@ -28,8 +34,9 @@ function renderCards({ image, title, artist, price, description }) {
   visitorContiner.append(card);
 }
 
+handleMenu(visitorContiner, settingsButton, settingsMenu, publishedItems);
+
 export function initVisitorListing() {
-  const publishedItems = items.filter((item) => item.isPublished);
   visitorContiner.innerHTML = "";
   publishedItems.forEach(renderCards);
 }

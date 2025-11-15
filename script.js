@@ -15,7 +15,7 @@ function handleRouting() {
 
   switch (hash) {
     case "landing":
-      populateArtistsOptions();
+      populateArtistsOptions("artist");
       break;
     case "visitor":
       initVisitorListing();

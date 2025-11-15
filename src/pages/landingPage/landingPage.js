@@ -1,8 +1,8 @@
 import { ENDPOINTS } from "../../endpoints/endpoints.js";
 
-const artistsSelect = document.querySelector("#artist");
+export function populateArtistsOptions(selector) {
+  const artistsSelect = document.querySelector(`#${selector}`);
 
-export function populateArtistsOptions() {
   fetch(ENDPOINTS.USERS)
     .then((res) => res.json())
     .then((data) => {
@@ -11,7 +11,6 @@ export function populateArtistsOptions() {
         const option = document.createElement("option");
         option.value = artist;
         option.textContent = artist;
-
         artistsSelect.appendChild(option);
       });
     });

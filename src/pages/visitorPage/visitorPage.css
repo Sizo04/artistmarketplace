@@ -45,3 +45,52 @@
   margin-top: 0.5em;
   text-align: left;
 }
+.settings-menu {
+  text-align: left;
+  background-color: #a16a5e;
+  color: #fcebd5;
+  display: none;
+  height: 100vh;
+}
+
+.settings-menu header {
+  color: #fcebd5;
+  box-shadow: none;
+  padding: 1em;
+  justify-content: space-between;
+}
+
+.input-container {
+  padding: 2em 1em;
+  border-bottom: 1px solid #fcebd5;
+  max-width: 90%;
+}
+
+.input-container input,
+select {
+  margin: 2em 0;
+  width: 30%;
+  background-color: #a16a5e;
+  border: 1px solid #fcebd5;
+  color: #fcebd5;
+}
+
+input::placeholder {
+  color: #fcebd5;
+}
+
+.min-max-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+footer {
+  position: fixed;
+  bottom: 1em;
+  right: 1em;
+}
+
+footer button {
+  border: none;
+  background: none;
+}

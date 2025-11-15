@@ -49,7 +49,56 @@
             <img src="./images/ant-design_home-filled.png" alt="" />
           </button>
         </header>
+        <div class="settings-menu" id="settingsMenu">
+          <form>
+            <header>
+              <h3>Filter By</h3>
+              <button id="closeFilter">
+                <img src="./images/closeFilter.png" alt="" />
+              </button>
+            </header>
+            <main>
+              <div class="input-container">
+                <label for="title"><p>By Item Title</p></label>
+                <input
+                  type="text"
+                  name="title"
+                  id="titleFilter"
+                  placeholder="Title"
+                />
+              </div>
+              <div class="input-container">
+                <label for="artist"><p>By Artist</p></label>
+                <select name="artist" id="artistFilter">
+                  <option value="">Select Artist</option>
+                </select>
+              </div>
+              <div class="input-container">
+                <p>By Price</p>
+                <div class="min-max-container">
+                  <div class="price-container">
+                    <label for="min">Min: </label>
+                    <input type="text" name="min" id="minPrice" />
+                  </div>
+                  <div class="price-container">
+                    <label for="max">Max: </label>
+                    <input type="text" name="max" id="maxPrice" />
+                  </div>
+                </div>
+              </div>
+              <div class="input-container">
+                <label for="type"><p>By Type</p></label>
+                <select name="type" id="typeFilter"></select>
+              </div>
+            </main>
+          </form>
+        </div>
         <main id="visitorCards"></main>
+        <footer>
+          <button id="settingsButton">
+            <img src="./images/Settings-button.png" alt="settings icon" />
+          </button>
+        </footer>
       </div>
     </section>
   </body>
