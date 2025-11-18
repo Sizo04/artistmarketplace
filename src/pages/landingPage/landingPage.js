@@ -3,6 +3,8 @@ import { ENDPOINTS } from "../../endpoints/endpoints.js";
 export function populateArtistsOptions(selector) {
   const artistsSelect = document.querySelector(`#${selector}`);
 
+  if (artistsSelect.innerHTML != "") return;
+
   fetch(ENDPOINTS.USERS)
     .then((res) => res.json())
     .then((data) => {

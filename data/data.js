@@ -12,8 +12,7 @@ export const items = [
     artist: "Leanne Graham",
     dateCreated: "2025-10-14T05:32:37.891Z",
     isPublished: true,
-    isAuctioning: false,
-    dateSold: "2025-10-18T05:03:47.314Z",
+    isAuctioning: true,
     priceSold: 1175,
   },
   {

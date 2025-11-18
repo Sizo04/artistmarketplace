@@ -1,7 +1,4 @@
-:root {
-  --primary-color: #fcebd5;
-  --secondary-color: #a16a5e;
-}
+@import "./src/root.css";
 * {
   margin: 0;
   padding: 0;

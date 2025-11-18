@@ -12,10 +12,13 @@
     />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="/src/pages/visitorPage/visitorPage.css" />
+    <link rel="stylesheet" href="./src/pages/artistPage/artistPage.css" />
+    <link rel="stylesheet" href="./src/root.css" />
     <script type="module" src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
   </head>
   <body>
-    <section class="landing-page page" id="landing">
+    <section class="landing-page page secondary-page" id="landing">
       <div class="container">
         <header>
           <p>Street ARTists</p>
@@ -26,7 +29,10 @@
           </div>
           <div class="join-card">
             <div class="top">
-              <h2>Join as Artist</h2>
+              <a href="#artistPage">
+                <h2>Join as Artist</h2>
+              </a>
+
               <select id="artist"></select>
             </div>
             <a href="#visitor">
@@ -88,7 +94,9 @@
               </div>
               <div class="input-container">
                 <label for="type"><p>By Type</p></label>
-                <select name="type" id="typeFilter"></select>
+                <select name="type" id="typeFilter">
+                  <option value="">Select Type</option>
+                </select>
               </div>
             </main>
           </form>
@@ -100,6 +108,41 @@
           </button>
         </footer>
       </div>
+    </section>
+    <section class="page" id="artistPage">
+      <header>
+        <aside>
+          <img src="/images/Logo.png" alt="logo" />
+          <p class="artist-name" id="artistName"></p>
+        </aside>
+        <button>
+          <img src="./images/ant-design_home-filled.png" alt="" />
+        </button>
+      </header>
+      <main>
+        <div class="container">
+          <div class="stats-container">
+            <div class="stats-card-container">
+              <div class="stats-card">
+                <p>Total Items Sold</p>
+                <h1 id="soldItems"></h1>
+              </div>
+              <div class="stats-card">
+                <p>Total Income</p>
+                <h1 id="totalIncome"></h1>
+              </div>
+            </div>
+            <div class="live-auction-price">
+              <p>Live Auctioning Item</p>
+              <h1 id="auctionedItemsPrice"></h1>
+              <p>current bid</p>
+            </div>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="myChart"></canvas>
+        </div>
+      </main>
     </section>
   </body>
 </html>

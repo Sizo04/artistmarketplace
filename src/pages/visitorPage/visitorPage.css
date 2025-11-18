@@ -66,8 +66,8 @@
   max-width: 90%;
 }
 
-.input-container input,
-select {
+.settings-menu .input-container input,
+.settings-menu .input-container select {
   margin: 2em 0;
   width: 30%;
   background-color: #a16a5e;

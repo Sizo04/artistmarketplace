@@ -12,9 +12,9 @@ export function handleMenu(
 ) {
   itemTypes.forEach((type) => {
     const option = document.createElement("option");
-    option.innerText = type;
-
-    typeFilter.appendChild(option);
+    option.textContent = type;
+    option.value = type;
+    typeFilter.append(option);
   });
 
   let rendered = false;
@@ -34,7 +34,7 @@ export function handleMenu(
       const artist = document.querySelector("#artistFilter").value;
       const priceMin = document.querySelector("#minPrice").value;
       const priceMax = document.querySelector("#maxPrice").value;
-      const type = "";
+      const type = document.querySelector("#typeFilter").value;
 
       const filteredItems = publishedItems.filter(
         (item) =>
