@@ -7,11 +7,6 @@ const settingsMenu = document.querySelector("#settingsMenu");
 
 export const publishedItems = items.filter((item) => item.isPublished);
 
-const salesbyDate = publishedItems.map((item) => {
-  const formattedDate = item?.dateSold?.split("T")[0] || null;
-  return { [formattedDate]: item.priceSold };
-});
-
 export function renderCards({ image, title, artist, price, description }) {
   const card = document.createElement("div");
   const images = document.createElement("img");

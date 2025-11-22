@@ -5,6 +5,14 @@ export function populateArtistsOptions(selector) {
 
   if (artistsSelect.innerHTML != "") return;
 
+  const defaultFilterValue = document.createElement("option");
+  defaultFilterValue.textContent = "All";
+  defaultFilterValue.value = "";
+
+  if (selector === "artistFilter") {
+    artistsSelect.appendChild(defaultFilterValue);
+  }
+
   fetch(ENDPOINTS.USERS)
     .then((res) => res.json())
     .then((data) => {

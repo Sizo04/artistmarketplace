@@ -1,11 +1,13 @@
+import { artistName } from "../../../../script.js";
 import { generateDateLabels } from "../../../utils/dates.js";
+import { renderChartData } from "./chartData.js";
 
 let statsChart;
 
-let days = generateDateLabels(14);
+let days = generateDateLabels(30);
 let formatedDays = [];
 days.forEach((day) => {
-  formatedDays.push(day.split("/")[0]);
+  formatedDays.push(day.split("-")[0]);
 });
 
 function createChart(labels, values) {
@@ -20,7 +22,7 @@ function createChart(labels, values) {
       datasets: [
         {
           label: "Amount",
-          data: [12, 19, 3, 5, 2, 3],
+          data: values,
           borderWidth: 1,
           backgroundColor: ["rgba(161, 108, 95, 1)"],
           barThickness: 7,
@@ -53,5 +55,19 @@ function createChart(labels, values) {
 }
 
 export function initChart() {
-  createChart(formatedDays);
+  const daysBtn = document.querySelectorAll("#daysBtn");
+
+  const values = renderChartData(artistName, days);
+  createChart(formatedDays, values);
+
+  daysBtn.forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      const daysOnButton = e.target.textContent.split(" ")[0];
+      const renderNumOfDays = formatedDays.slice(0, daysOnButton);
+      const renderValuesforNumOfDays = values.slice(0, daysOnButton);
+      createChart(renderNumOfDays, renderValuesforNumOfDays);
+      daysBtn.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+    });
+  });
 }

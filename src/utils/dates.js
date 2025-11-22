@@ -14,5 +14,5 @@ export function generateDateLabels(daysAgo = 7) {
 }
 
 export function formatDate(date) {
-  return new Date(date).toLocaleDateString("en-GB");
+  return new Date(date).toLocaleDateString("en-GB").replace(/\//g, "-");
 }

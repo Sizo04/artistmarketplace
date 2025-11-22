@@ -75,9 +75,7 @@
               </div>
               <div class="input-container">
                 <label for="artist"><p>By Artist</p></label>
-                <select name="artist" id="artistFilter">
-                  <option value="">Select Artist</option>
-                </select>
+                <select name="artist" id="artistFilter"></select>
               </div>
               <div class="input-container">
                 <p>By Price</p>
@@ -94,9 +92,7 @@
               </div>
               <div class="input-container">
                 <label for="type"><p>By Type</p></label>
-                <select name="type" id="typeFilter">
-                  <option value="">Select Type</option>
-                </select>
+                <select name="type" id="typeFilter"></select>
               </div>
             </main>
           </form>
@@ -115,10 +111,17 @@
           <img src="/images/Logo.png" alt="logo" />
           <p class="artist-name" id="artistName"></p>
         </aside>
-        <button>
-          <img src="./images/ant-design_home-filled.png" alt="" />
+        <button id="menuBtn">
+          <img src="./images/menu.png" alt="" />
         </button>
       </header>
+      <div class="hamburger-menu hidden" id="hamburgerMenu">
+        <ul>
+          <li><a href="">Home</a></li>
+          <li><a href="">Items</a></li>
+          <li><a href="">Auction</a></li>
+        </ul>
+      </div>
       <main>
         <div class="container">
           <div class="stats-container">
@@ -137,6 +140,14 @@
               <h1 id="auctionedItemsPrice"></h1>
               <p>current bid</p>
             </div>
+          </div>
+        </div>
+        <div class="btns">
+          <p>Display my income for last</p>
+          <div class="buttons-for-days-filter">
+            <button id="daysBtn">7 days</button>
+            <button id="daysBtn">14 days</button>
+            <button class="active" id="daysBtn">30 days</button>
           </div>
         </div>
         <div class="chart-container">

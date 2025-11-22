@@ -4,6 +4,12 @@ import { renderCards } from "../visitorPage.js";
 
 let typeFilter = document.querySelector("#typeFilter");
 
+const defaultFilterValue = document.createElement("option");
+defaultFilterValue.textContent = "All";
+defaultFilterValue.value = "";
+
+typeFilter.appendChild(defaultFilterValue);
+
 export function handleMenu(
   container,
   settingsButton,
@@ -17,14 +23,10 @@ export function handleMenu(
     typeFilter.append(option);
   });
 
-  let rendered = false;
   settingsButton.addEventListener("click", (e) => {
     if (e.target.src === "http://127.0.0.1:5500/images/Settings-button.png") {
       settingsMenu.style.display = "flex";
-      if (!rendered) {
-        populateArtistsOptions("artistFilter");
-        rendered = true;
-      }
+      populateArtistsOptions("artistFilter");
       container.innerHTML = "";
       e.target.src = "http://127.0.0.1:5500/images/submit-button.png";
     } else {
