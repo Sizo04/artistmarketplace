@@ -1,0 +1,53 @@
+import { items } from "../../../data/data.js";
+
+let itemsContainer = document.querySelector("#itemsContainer");
+
+const savedItems = JSON.parse(localStorage.getItem("items")) || items;
+
+function createItems(item) {
+  const card = document.createElement("card");
+  card.classList.add("art-card");
+
+  const date = item.dateCreated;
+
+  const formatedDate = date ? date.toString().split("T")[0] : "Not Published";
+  const publishBtnText = item.isPublished ? "Unpublish" : "Publish";
+  const publishBtnClass = item.isPublished ? "unpublish" : "publish";
+
+  card.innerHTML = `
+    <img
+      src="${item.image}"
+      alt="Artwork"
+      class="card-image"
+    />
+
+    <div class="card-content">
+      <div class="card-header">
+        <div>
+          <h2 class="item-title">${item.title}</h2>
+          <p class="item-date">${formatedDate}</p>
+        </div>
+        <span class="item-price">$${item.price}</span>
+      </div>
+
+      <p class="item-description">${item.description}</p>
+    </div>
+
+    <div class="card-actions">
+      <button value=${item.id} class="btn auction">Send to Auction</button>
+        <button value="${item.id}" class="btn ${publishBtnClass}">
+        ${publishBtnText}
+      </button>
+      <button  value=${item.id}  class="btn remove">Remove</button>
+      <button  value=${item.id} class="btn edit">Edit</button>
+    </div>
+  `;
+
+  itemsContainer.appendChild(card);
+}
+
+export function initItemsPage(artist) {
+  const artistItems = savedItems.filter((item) => item.artist === artist);
+  itemsContainer.innerHTML = "";
+  artistItems.forEach((item) => createItems(item));
+}

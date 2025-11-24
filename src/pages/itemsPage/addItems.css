@@ -1,0 +1,77 @@
+.add-item-menu {
+  text-align: left;
+  background-color: #a16a5e;
+  color: #fcebd5;
+  display: none;
+  height: 90vh;
+}
+
+.items-filter-header {
+  display: flex;
+  max-width: 90%;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+}
+
+.item-inputs {
+  display: flex;
+  flex-direction: column;
+  max-width: 90%;
+  margin: auto;
+}
+
+.item-inputs label {
+  margin-top: 2em;
+}
+
+.item-inputs input {
+  background: none;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  height: 25px;
+  max-width: 100%;
+}
+
+#itemDescription {
+  height: 85px;
+}
+
+.type-price-container {
+  display: flex;
+  margin-top: 2em;
+  justify-content: space-between;
+}
+
+.inside-container {
+  max-width: 45%;
+}
+
+.or {
+  margin: 1em auto;
+}
+
+#photoButton {
+  height: 250px;
+  background: none;
+  border: 2px dashed var(--primary-color);
+  color: var(--primary-color);
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin: 1em 0;
+}
+
+.action-buttons button {
+  font-weight: bolder;
+  width: 45%;
+  height: 35px;
+  border: none;
+}
+
+.add-item-btn {
+  background-color: var(--orange);
+  color: var(--primary-color);
+}

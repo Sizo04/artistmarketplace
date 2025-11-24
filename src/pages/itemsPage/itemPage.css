@@ -1,0 +1,117 @@
+.create-item {
+  background-color: var(--secondary-bg-color);
+  color: var(--secondary-color);
+  margin: 1em;
+}
+
+#itemsPage .container {
+  background-color: var(--secondary-bg-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+}
+
+#itemsPage .art-card {
+  width: 100%;
+  flex-direction: column;
+  background: #f0d3b0;
+  text-align: left;
+
+  overflow: hidden;
+}
+
+#itemsPage .card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+#itemsPage .card-content {
+  padding: 15px;
+}
+
+#itemsPage .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+#itemsPage .item-title {
+  margin: 0;
+  font-size: 18px;
+  color: #4a3a2a;
+}
+
+#itemsPage .item-date {
+  margin: 0;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+#itemsPage .item-price {
+  background: var(--secondary-color);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+#itemsPage .item-description {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #4a3a2a;
+  line-height: 1.4;
+}
+
+#itemsPage .card-actions {
+  display: flex;
+  gap: 8px;
+  background: var(--secondary-color);
+  padding: 12px;
+}
+
+#itemsPage .btn {
+  flex: 1;
+  border: none;
+  padding: 10px 0;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#itemsPage .auction {
+  background: #3169c9;
+}
+
+#itemsPage .unpublish {
+  background: #2a944a;
+}
+#itemsPage .publish {
+  color: black;
+}
+
+#itemsPage .remove {
+  background: #c64538;
+}
+
+#itemsPage .edit {
+  background: var(--primary-color);
+  color: black;
+}
+
+.add-item {
+  background-color: var(--primary-color);
+  width: 100%;
+  border: none;
+}
+
+.add-item p {
+  font-size: 18px;
+  padding: 2em;
+  max-width: 90%;
+  border: 4px dotted var(--secondary-color);
+}

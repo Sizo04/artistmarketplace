@@ -14,6 +14,8 @@
     <link rel="stylesheet" href="/src/pages/visitorPage/visitorPage.css" />
     <link rel="stylesheet" href="./src/pages/artistPage/artistPage.css" />
     <link rel="stylesheet" href="./src/root.css" />
+    <link rel="stylesheet" href="./src/pages/itemsPage/itemPage.css" />
+    <link rel="stylesheet" href="./src/pages/itemsPage/addItems.css" />
     <script type="module" src="script.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
   </head>
@@ -105,20 +107,21 @@
         </footer>
       </div>
     </section>
+
     <section class="page" id="artistPage">
-      <header>
+      <header class="secondary-header">
         <aside>
           <img src="/images/Logo.png" alt="logo" />
           <p class="artist-name" id="artistName"></p>
         </aside>
-        <button id="menuBtn">
+        <button class="menuBtn">
           <img src="./images/menu.png" alt="" />
         </button>
       </header>
-      <div class="hamburger-menu hidden" id="hamburgerMenu">
+      <div class="hamburger-menu hidden">
         <ul>
-          <li><a href="">Home</a></li>
-          <li><a href="">Items</a></li>
+          <li><a href="#artistPage">Home</a></li>
+          <li><a href="#itemsPage">Items</a></li>
           <li><a href="">Auction</a></li>
         </ul>
       </div>
@@ -153,6 +156,68 @@
         <div class="chart-container">
           <canvas id="myChart"></canvas>
         </div>
+      </main>
+    </section>
+
+    <section class="page" id="itemsPage">
+      <header class="secondary-header">
+        <aside>
+          <img src="/images/Logo.png" alt="logo" />
+          <p class="artist-name" id="artistName"></p>
+        </aside>
+        <button class="menuBtn">
+          <img src="./images/menu.png" alt="" />
+        </button>
+      </header>
+      <div class="hamburger-menu hidden">
+        <ul>
+          <li><a href="#artistPage">Home</a></li>
+          <li><a href="#itemsPage">Items</a></li>
+          <li><a href="">Auction</a></li>
+        </ul>
+      </div>
+      <div class="add-item-menu" id="itemMenu">
+        <div class="items-filter-header">
+          <h1>Add new Item</h1>
+          <form class="is-published">
+            <label for="checkbox">is Published</label>
+            <input name="checkbox" type="checkbox" />
+          </form>
+        </div>
+        <form class="item-inputs">
+          <label for="itemTitle">Title</label>
+          <input type="text" name="itemTitle" id="itemTitle" />
+          <label for="itemDescription">Description</label>
+          <input type="text" name="itemDescription" id="itemDescription" />
+          <div class="type-price-container">
+            <div class="inside-container">
+              <label for="itemType">Type</label>
+              <input type="text" name="itemType" id="itemType" />
+            </div>
+            <div class="inside-container">
+              <label for="itemPrice">Price</label>
+              <input type="text" name="itemPrice" id="itemPrice" />
+            </div>
+          </div>
+          <label for="itemImage">Image URL</label>
+          <input type="text" name="itemImage" id="itemImage" />
+
+          <p class="or">OR</p>
+          <button id="photoButton">
+            <img src="./images/take-photo.png" alt="take a photo" />
+            <p>Take a Snapshot</p>
+          </button>
+          <div class="action-buttons">
+            <button class="add-item-btn">Add New Item</button>
+            <button class="cancel-button" id="cancelButton">Cancel</button>
+          </div>
+        </form>
+      </div>
+      <main>
+        <div class="create-item">
+          <button class="add-item" id="addItem"><p>+ Add new Item</p></button>
+        </div>
+        <div class="container" id="itemsContainer"></div>
       </main>
     </section>
   </body>

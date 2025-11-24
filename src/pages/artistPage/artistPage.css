@@ -1,20 +1,20 @@
-#artistPage aside {
+.secondary-header aside {
   display: flex;
   align-items: center;
 }
 
-#artistPage aside img {
+.secondary-header aside img {
   max-width: 104px;
 }
 
-#artistPage header {
+.secondary-header {
   padding: 0;
   display: flex;
   align-items: center;
   justify-content: space-around;
 }
 
-#artistPage header button {
+.secondary-header button {
   border: none;
   background: none;
   cursor: pointer;
