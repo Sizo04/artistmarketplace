@@ -1,11 +1,12 @@
 import { items } from "../../../data/data.js";
+import { getPublishedItems } from "../../../script.js";
 import { handleMenu } from "./settingsFilter/settingsFilter.js";
 
 const visitorContiner = document.querySelector("#visitorCards");
 const settingsButton = document.querySelector("#settingsButton");
 const settingsMenu = document.querySelector("#settingsMenu");
 
-export const publishedItems = items.filter((item) => item.isPublished);
+const publishedItems = getPublishedItems();
 
 export function renderCards({ image, title, artist, price, description }) {
   const card = document.createElement("div");

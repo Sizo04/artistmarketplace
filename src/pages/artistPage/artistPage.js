@@ -1,6 +1,6 @@
-import { artistName } from "../../../script.js";
+import { artistName, getStoredItems } from "../../../script.js";
 import { generateDateLabels } from "../../utils/dates.js";
-import { publishedItems } from "../visitorPage/visitorPage.js";
+
 import { initChart } from "./chart/chart.js";
 import { renderChartData } from "./chart/chartData.js";
 
@@ -9,7 +9,7 @@ const totalIncome = document.querySelector("#totalIncome");
 const currentAuctionListPrice = document.querySelector("#auctionedItemsPrice");
 
 export function initArtistPage() {
-  const artistObject = publishedItems.filter(
+  const artistObject = getStoredItems().filter(
     (item) => item.artist.toLowerCase() === artistName?.toLowerCase()
   );
 
@@ -30,5 +30,5 @@ export function initArtistPage() {
   });
   currentAuctionListPrice.textContent = `$${liveAuctionPrice}`;
 
-  initChart(renderChartData(artistName.toLowerCase(), generateDateLabels(39)));
+  initChart(renderChartData(artistName.toLowerCase(), generateDateLabels()));
 }

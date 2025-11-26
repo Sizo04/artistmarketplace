@@ -1,5 +1,5 @@
 import { initArtistPage } from "./src/pages/artistPage/artistPage.js";
-import { handleAddItemMenu } from "./src/pages/itemsPage/addItem.js";
+/*import { handleAddItemMenu } from "./src/pages/itemsPage/addItemMenu.js";*/
 import { initItemsPage } from "./src/pages/itemsPage/itemsPage.js";
 import { populateArtistsOptions } from "./src/pages/landingPage/landingPage.js";
 import { initVisitorListing } from "./src/pages/visitorPage/visitorPage.js";
@@ -9,6 +9,18 @@ export let artistName = "";
 
 export const selectedArtist = document.querySelector("#artist");
 const artistNameInNav = document.querySelectorAll(".artist-name");
+
+if (!localStorage.getItem("items")) {
+  localStorage.setItem("items", JSON.stringify(items));
+}
+
+export function getStoredItems() {
+  return JSON.parse(localStorage.getItem("items")) || [];
+}
+
+export function getPublishedItems() {
+  return getStoredItems().filter((item) => item.isPublished);
+}
 
 function populateArtistName() {
   artistNameInNav.forEach((tag) => {
@@ -41,7 +53,7 @@ function handleRouting() {
   switch (hash) {
     case "landing":
       populateArtistsOptions("artist");
-      localStorage.setItem("items", JSON.stringify(items));
+
       break;
     case "visitor":
       initVisitorListing();
@@ -53,7 +65,6 @@ function handleRouting() {
       break;
     case "itemsPage":
       initItemsPage(artistName);
-      handleAddItemMenu();
     default:
       break;
   }

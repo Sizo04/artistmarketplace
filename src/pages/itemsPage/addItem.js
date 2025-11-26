@@ -1,14 +1,24 @@
-const addItemBtn = document.querySelector("#addItem");
-const itemMenu = document.querySelector("#itemMenu");
-const cancelBtn = document.querySelector("#cancelButton");
+import { getStoredItems } from "../../../script.js";
 
-export function handleAddItemMenu() {
-  addItemBtn.addEventListener("click", () => {
-    itemMenu.style.display = "block";
-    addItemBtn.style.display = "none";
-  });
-  cancelBtn.addEventListener("click", () => {
-    itemMenu.style.display = "none";
-    addItemBtn.style.display = "block";
-  });
+export function addItem(title, description, type, price, image, artist) {
+  const storedItems = getStoredItems();
+  const newItem = {
+    id: Date.now(),
+    title,
+    description,
+    type,
+    image,
+    price: Number(price),
+    artist,
+    dateCreated: new Date().toISOString(),
+    isPublished: true,
+    isAuctioning: false,
+    priceSold: null,
+    dateSold: null,
+  };
+
+  storedItems.push(newItem);
+  console.log(storedItems);
+
+  localStorage.setItem("items", JSON.stringify(storedItems));
 }

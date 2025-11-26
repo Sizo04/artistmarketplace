@@ -1,10 +1,9 @@
 import { items } from "../../../data/data.js";
+import { handleAddItemMenu } from "./addItemMenu.js";
 
 let itemsContainer = document.querySelector("#itemsContainer");
 
-const savedItems = JSON.parse(localStorage.getItem("items")) || items;
-
-function createItems(item) {
+export function createItems(item) {
   const card = document.createElement("card");
   card.classList.add("art-card");
 
@@ -47,6 +46,9 @@ function createItems(item) {
 }
 
 export function initItemsPage(artist) {
+  handleAddItemMenu();
+  const savedItems = JSON.parse(localStorage.getItem("items")) || [];
+
   const artistItems = savedItems.filter((item) => item.artist === artist);
   itemsContainer.innerHTML = "";
   artistItems.forEach((item) => createItems(item));

@@ -1,4 +1,6 @@
-import { publishedItems } from "../../visitorPage/visitorPage.js";
+import { getPublishedItems } from "../../../../script.js";
+
+const publishedItems = getPublishedItems();
 
 export function renderChartData(artist, dates) {
   const artistPublishedArt = publishedItems.filter(

@@ -171,7 +171,7 @@
       </header>
       <div class="hamburger-menu hidden">
         <ul>
-          <li><a href="#artistPage">Home</a></li>
+          <li><a href="#artistPage" id="homeBtn">Home</a></li>
           <li><a href="#itemsPage">Items</a></li>
           <li><a href="">Auction</a></li>
         </ul>
@@ -208,14 +208,18 @@
             <p>Take a Snapshot</p>
           </button>
           <div class="action-buttons">
-            <button class="add-item-btn">Add New Item</button>
+            <button class="add-item-btn" id="addItemToItemsList">
+              Add New Item
+            </button>
             <button class="cancel-button" id="cancelButton">Cancel</button>
           </div>
         </form>
       </div>
       <main>
         <div class="create-item">
-          <button class="add-item" id="addItem"><p>+ Add new Item</p></button>
+          <button class="add-item" id="addItemMenuBtn">
+            <p>+ Add new Item</p>
+          </button>
         </div>
         <div class="container" id="itemsContainer"></div>
       </main>
