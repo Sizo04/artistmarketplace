@@ -1,4 +1,3 @@
-import { items } from "../../../data/data.js";
 import { getPublishedItems } from "../../../script.js";
 import { handleMenu } from "./settingsFilter/settingsFilter.js";
 
@@ -37,6 +36,8 @@ export function renderCards({ image, title, artist, price, description }) {
 handleMenu(visitorContiner, settingsButton, settingsMenu, publishedItems);
 
 export function initVisitorListing() {
+  const publishedItems = getPublishedItems();
+
   visitorContiner.innerHTML = "";
   publishedItems.forEach(renderCards);
 }

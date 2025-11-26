@@ -181,40 +181,46 @@
           <h1>Add new Item</h1>
           <form class="is-published">
             <label for="checkbox">is Published</label>
-            <input name="checkbox" type="checkbox" />
+            <input name="checkbox" type="checkbox" id="isPublishedCheckbox" />
           </form>
         </div>
         <form class="item-inputs">
           <label for="itemTitle">Title</label>
-          <input type="text" name="itemTitle" id="itemTitle" />
+          <input type="text" name="itemTitle" id="itemTitle" required />
           <label for="itemDescription">Description</label>
-          <input type="text" name="itemDescription" id="itemDescription" />
+          <input
+            type="text"
+            name="itemDescription"
+            id="itemDescription"
+            required
+          />
           <div class="type-price-container">
             <div class="inside-container">
               <label for="itemType">Type</label>
-              <input type="text" name="itemType" id="itemType" />
+              <input type="text" name="itemType" id="itemType" required />
             </div>
             <div class="inside-container">
               <label for="itemPrice">Price</label>
-              <input type="text" name="itemPrice" id="itemPrice" />
+              <input type="text" name="itemPrice" id="itemPrice" required />
             </div>
           </div>
           <label for="itemImage">Image URL</label>
           <input type="text" name="itemImage" id="itemImage" />
 
           <p class="or">OR</p>
-          <button id="photoButton">
+          <a href="#captureImagePage" id="photoButton" class="photo-button">
             <img src="./images/take-photo.png" alt="take a photo" />
             <p>Take a Snapshot</p>
-          </button>
+          </a>
           <div class="action-buttons">
-            <button class="add-item-btn" id="addItemToItemsList">
+            <button class="add-item-btn" id="addItemToItemsList" type="submit">
               Add New Item
             </button>
             <button class="cancel-button" id="cancelButton">Cancel</button>
           </div>
         </form>
       </div>
+
       <main>
         <div class="create-item">
           <button class="add-item" id="addItemMenuBtn">
@@ -223,6 +229,16 @@
         </div>
         <div class="container" id="itemsContainer"></div>
       </main>
+    </section>
+    <section class="page" id="captureImagePage">
+      <h1>Capture Image Page</h1>
+
+      <video autoplay id="liveStream"></video>
+      <canvas style="display: none" id="screenShotCanvas"></canvas>
+
+      <button id="captureImage">
+        <img src="./images/take-photo.png" alt="take photo" />
+      </button>
     </section>
   </body>
 </html>

@@ -56,6 +56,8 @@
   background: none;
   border: 2px dashed var(--primary-color);
   color: var(--primary-color);
+  background-position: center;
+  background-size: cover;
 }
 
 .action-buttons {
@@ -74,4 +76,32 @@
 .add-item-btn {
   background-color: var(--orange);
   color: var(--primary-color);
+}
+
+.photo-button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+video {
+  max-width: 90%;
+}
+
+video#liveStream {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  max-height: 50vh;
+  border-radius: 8px;
+}
+
+#captureImage {
+  background: none;
+  border: none;
+}
+#captureImagePage {
+  height: 100vh;
+  background-color: var(--secondary-color);
 }
