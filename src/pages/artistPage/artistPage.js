@@ -19,7 +19,7 @@ export function initArtistPage() {
 
   let income = 0;
   artistObject.forEach((item) => {
-    income += item.priceSold;
+    income += +item.priceSold;
   });
   totalIncome.textContent = income ? `$${income}` : "$0";
 

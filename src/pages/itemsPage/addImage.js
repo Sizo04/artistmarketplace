@@ -7,8 +7,6 @@ const imageButton = document.querySelector("#photoButton");
 let itemsContainer = document.querySelector("#itemsContainer");
 
 export function initCaptureImagePage() {
-  console.log("initCaptureImagePage");
-
   navigator.mediaDevices
     .getUserMedia({
       video: {

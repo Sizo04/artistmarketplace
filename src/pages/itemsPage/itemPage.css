@@ -115,3 +115,10 @@
   max-width: 90%;
   border: 4px dotted var(--secondary-color);
 }
+
+.disabled {
+  opacity: 30%;
+}
+#editMenu {
+  display: none;
+}
