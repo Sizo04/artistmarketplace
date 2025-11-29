@@ -1,0 +1,21 @@
+#auctionPage aside {
+  display: flex;
+  align-items: center;
+}
+
+#auctionPage aside img {
+  max-width: 104px;
+}
+
+#auctionPage header {
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+#auctionPage header button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}

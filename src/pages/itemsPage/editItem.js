@@ -1,6 +1,7 @@
 import { artistName, getStoredItems } from "../../../script.js";
-import { capturedImage } from "./capturedImg.js";
+import { capturedImage } from "./addingImage/capturedImg.js";
 import { initItemsPage } from "./itemsPage.js";
+
 const publishCheckbox = document.querySelector("#isPublishedCheckbox");
 const title = document.querySelector("#editItemTitle");
 const description = document.querySelector("#editItemDescription");

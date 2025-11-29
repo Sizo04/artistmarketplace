@@ -1,4 +1,5 @@
 import { artistName, getStoredItems } from "../../../script.js";
+import { startTimer } from "../../utils/timer.js";
 import { editItem } from "./editItem.js";
 
 import { initItemsPage } from "./itemsPage.js";
@@ -32,6 +33,8 @@ export function handleActionButtons() {
     selectedItem.isAuctioning = true;
 
     localStorage.setItem("items", JSON.stringify(items));
+
+    startTimer(12);
   }
 
   editButtons.forEach((btn) => {

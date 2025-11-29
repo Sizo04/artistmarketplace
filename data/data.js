@@ -161,7 +161,7 @@ export const items = [
     isPublished: true,
     isAuctioning: false,
     dateSold: "2025-11-02T08:41:15.984Z",
-    priceSold: 3700,
+    priceSold: 0,
     title: "Aurora Borealis Reverie",
     type: "digital",
   },

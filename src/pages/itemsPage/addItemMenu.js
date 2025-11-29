@@ -1,6 +1,9 @@
 import { selectedArtist } from "../../../script.js";
 import { addItem } from "./addItem.js";
-import { getCapturedImage, setCapturedImage } from "./capturedImg.js";
+import {
+  getCapturedImage,
+  setCapturedImage,
+} from "./addingImage/capturedImg.js";
 import { initItemsPage } from "./itemsPage.js";
 
 const addItemMenuBtn = document.querySelector("#addItemMenuBtn");

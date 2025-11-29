@@ -15,7 +15,10 @@ export function createItems(item) {
   const publishBtnClass = item.isPublished ? "unpublish" : "publish";
 
   const auctioning = isAnyItemOnAuction();
-  const auctionDisabled = auctioning ? "disabled" : "";
+  const isSold = item.priceSold;
+  const published = item.isPublished;
+
+  const auctionDisabled = auctioning || isSold || !published ? "disabled" : "";
 
   card.innerHTML = `
     <img

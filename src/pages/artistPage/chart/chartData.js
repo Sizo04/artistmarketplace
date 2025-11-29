@@ -1,15 +1,15 @@
-import { getPublishedItems } from "../../../../script.js";
+import { getStoredItems } from "../../../../script.js";
 
-const publishedItems = getPublishedItems();
+const storedItems = getStoredItems();
 
 export function renderChartData(artist, dates) {
-  const artistPublishedArt = publishedItems.filter(
+  const artistArt = storedItems.filter(
     (item) => item.artist.toLowerCase() === artist.toLowerCase()
   );
 
   const salesByDateObj = {};
 
-  artistPublishedArt.forEach((item) => {
+  artistArt.forEach((item) => {
     if (item.dateSold) {
       const formattedDate = item.dateSold.split("T")[0];
       const [year, month, day] = formattedDate.split("-");

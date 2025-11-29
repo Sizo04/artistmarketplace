@@ -4,7 +4,8 @@ import { initItemsPage } from "./src/pages/itemsPage/itemsPage.js";
 import { populateArtistsOptions } from "./src/pages/landingPage/landingPage.js";
 import { initVisitorListing } from "./src/pages/visitorPage/visitorPage.js";
 import { items } from "./data/data.js";
-import { initCaptureImagePage } from "./src/pages/itemsPage/addImage.js";
+import { initCaptureImagePage } from "./src/pages/itemsPage/addingImage/addImage.js";
+import { initAuctionPage } from "./src/pages/auctionPage/auctionPage.js";
 
 export let artistName = "";
 
@@ -67,9 +68,13 @@ function handleRouting() {
     case "itemsPage":
       initItemsPage(artistName);
       break;
-    default:
     case "captureImagePage":
       initCaptureImagePage();
+      break;
+    case "auctionPage":
+      console.log("auction");
+      initAuctionPage();
+    default:
       break;
   }
 }
