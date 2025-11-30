@@ -1,0 +1,109 @@
+#visitorHome aside {
+  display: flex;
+  align-items: center;
+}
+
+#visitorHome aside img {
+  max-width: 104px;
+}
+
+#visitorHome header {
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+#visitorHome header button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.masterpiece {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  background-image: url(/images/Bricks.png);
+  padding: 3em 1em;
+}
+
+.masterpiece h2 {
+  font-size: 30px;
+  max-width: 50%;
+  font-weight: 500;
+  color: var(--secondary-color);
+}
+
+.masterpiece a {
+  text-decoration: none;
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  padding: 0.5em 1em;
+}
+
+.full-carousel {
+  background-color: var(--secondary-bg-color);
+  padding: 2em 0;
+  overflow: hidden;
+}
+
+.carousel {
+  display: flex;
+  width: calc(106px * 6);
+}
+
+.carousel img {
+  margin: 0 1em;
+  object-fit: cover;
+}
+
+.top-slider {
+  animation: scroll-left 6s linear infinite;
+}
+
+.bottom-slider {
+  animation: scroll-right 6s linear infinite;
+}
+
+.review {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2em;
+}
+
+.border {
+  padding-left: 1em;
+  border-left: 1px solid var(--secondary-color);
+  color: var(--secondary-color);
+}
+
+.review-left {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  margin-right: 1em;
+}
+
+.review-left img {
+  margin-top: -40%;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
