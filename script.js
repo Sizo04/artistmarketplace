@@ -72,7 +72,6 @@ function handleRouting() {
       initCaptureImagePage();
       break;
     case "auctionPage":
-      console.log("auction");
       initAuctionPage();
     default:
       break;

@@ -34,7 +34,7 @@ export function handleActionButtons() {
 
     localStorage.setItem("items", JSON.stringify(items));
 
-    startTimer(12);
+    startTimer(120);
   }
 
   editButtons.forEach((btn) => {

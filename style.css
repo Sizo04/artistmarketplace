@@ -52,6 +52,11 @@ header {
   color: var(--secondary-color);
 }
 
+.join-card a {
+  text-decoration: none;
+  color: var(--secondary-color);
+}
+
 .join-card h2 {
   margin: 20px 0;
   font-size: 45px;

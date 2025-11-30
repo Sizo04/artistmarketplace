@@ -11,6 +11,8 @@ export function startTimer(durationInSeconds) {
   timerInterval = setInterval(() => {
     const timeLeft = getTimeLeft();
 
+    localStorage.setItem("auctionTimeLeft", timeLeft);
+
     if (timeLeft === 0) {
       const items = getStoredItems();
       const itemOnAuction = items.find((item) => item.isAuctioning);
@@ -23,6 +25,7 @@ export function startTimer(durationInSeconds) {
       itemOnAuction.isAuctioning = false;
 
       localStorage.setItem("items", JSON.stringify(items));
+      localStorage.removeItem("auctionTimeLeft");
 
       clearInterval(timerInterval);
       timerInterval = null;

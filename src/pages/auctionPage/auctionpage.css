@@ -19,3 +19,50 @@
   background: none;
   cursor: pointer;
 }
+
+.auctioning-item img {
+  max-width: 100%;
+}
+
+.bidding-input {
+  display: flex;
+  justify-content: space-between;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.bidding-input input {
+  background-color: var(--seconday-bg-color);
+  border: 2px solid var(--secondary-color);
+  border-radius: 5px;
+  color: var(--secondary-color);
+}
+
+.bidding-input button {
+  padding: 0 2em;
+  background-color: var(--primary-color);
+  border: 2px solid var(--secondary-color);
+  border-radius: 5px;
+  color: var(--secondary-color);
+}
+
+#results {
+  max-width: 80%;
+  margin: 0 auto;
+  list-style-type: none;
+}
+
+.bid {
+  text-align: left;
+  color: var(--orange);
+}
+
+.my-bid {
+  text-align: right;
+  color: #2a944a;
+}
+
+#auctionPage h2 {
+  color: var(--secondary-color);
+  margin: 1em 0;
+}
