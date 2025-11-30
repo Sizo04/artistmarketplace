@@ -1,0 +1,111 @@
+.secondary-header aside {
+  display: flex;
+  align-items: center;
+}
+
+.secondary-header aside img {
+  max-width: 104px;
+}
+
+.secondary-header {
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.secondary-header button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.stats-container {
+  padding: 2em 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  background-color: var(--secondary-bg-color);
+}
+
+.stats-card-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+}
+
+.stats-card {
+  width: 50%;
+  padding: 1em 0;
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+.stats-card p {
+  margin-bottom: 10px;
+}
+
+.live-auction-price {
+  background-color: var(--orange);
+  color: var(--primary-color);
+  padding: 1em 0;
+}
+#myChart {
+  width: 100%;
+  max-width: 600px;
+  height: 40vh;
+}
+
+.buttons-for-days-filter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  gap: 2em;
+}
+
+.btns {
+  margin: 1em;
+}
+
+.btns p {
+  text-align: left;
+  font-size: 18px;
+  color: var(--secondary-color);
+}
+
+.btns button {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  border: none;
+  padding: 0.5em 2em;
+  margin: 1em 0;
+}
+
+.btns button.active {
+  background-color: var(--orange);
+}
+.hidden {
+  display: none;
+}
+
+.hamburger-menu {
+  position: absolute;
+  width: 100%;
+  background-color: var(--secondary-color);
+  font-size: 32px;
+}
+
+.hamburger-menu ul {
+  list-style-type: none;
+}
+
+.hamburger-menu li {
+  margin: 15px;
+}
+
+.hamburger-menu a {
+  color: var(--primary-color);
+  text-decoration: none;
+}

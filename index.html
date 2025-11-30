@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="/src/pages/visitorPage/visitorPage.css" />
+    <link rel="stylesheet" href="./src/pages/artistPage/artistPage.css" />
+    <link rel="stylesheet" href="./src/root.css" />
+    <link rel="stylesheet" href="./src/pages/itemsPage/itemPage.css" />
+    <link rel="stylesheet" href="./src/pages/itemsPage/addItems.css" />
+    <link rel="stylesheet" href="./src/pages/auctionPage/auctionpage.css" />
+    <link rel="stylesheet" href="./src/pages/visitorHome/visitorHomePage.css" />
+    <script type="module" src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <section class="landing-page page secondary-page" id="landing">
+      <div class="container">
+        <header>
+          <p>Street ARTists</p>
+        </header>
+        <main>
+          <div class="logo">
+            <img src="./images/Logo.png" alt="logo" />
+          </div>
+          <div class="join-card">
+            <div class="top">
+              <a href="#artistPage">
+                <h2>Join as Artist</h2>
+              </a>
+
+              <select id="artist"></select>
+            </div>
+            <a href="#visitorHome">
+              <div class="bottom">
+                <h2>Join as Visitor</h2>
+              </div>
+            </a>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <section class="page" id="visitorHome">
+      <div class="container">
+        <header>
+          <aside>
+            <img src="/images/Logo.png" alt="logo" />
+            <p>Street ARTists</p>
+          </aside>
+          <a href="#auctionPage">
+            <img src="./images/ant-design_home-filled.png" alt="" />
+          </a>
+        </header>
+        <main>
+          <div class="masterpiece">
+            <h2>Looking for masterpiece?</h2>
+            <a href="#visitor">Find one now!</a>
+          </div>
+          <div class="full-carousel">
+            <div class="carousel-container">
+              <div class="carousel top-slider">
+                <a href="#visitor">
+                  <img src="./images/image1.png" alt="" />
+                </a>
+                <a href="#visitor">
+                  <img src="./images/image2.png" alt="" />
+                </a>
+                <a href="#visitor">
+                  <img src="./images/image3.png" alt="" />
+                </a>
+                <a href="#visitor">
+                  <img src="./images/image1.png" alt="" />
+                </a>
+                <a href="#visitor">
+                  <img src="./images/image2.png" alt="" />
+                </a>
+                <a href="#visitor">
+                  <img src="./images/image3.png" alt="" />
+                </a>
+              </div>
+            </div>
+
+            <div class="carousel-container">
+              <div class="carousel bottom-slider">
+                <a href="#visitor">
+                  <img src="./images/image1.png" alt="" />
+                </a>
+                <a href="#visitor">
+                  <img src="./images/image2.png" alt="" />
+                </a>
+                <a href="#visitor">
+                  <img src="./images/image3.png" alt="" />
+                </a>
+                <a href="#visitor">
+                  <img src="./images/image1.png" alt="" />
+                </a>
+                <a href="#visitor">
+                  <img src="./images/image2.png" alt="" />
+                </a>
+                <a href="#visitor">
+                  <img src="./images/image3.png" alt="" />
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="review">
+            <div class="review-text review-left">
+              <img src="./images/elipse.png" alt="profile" />
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit ut
+                aliquam, purus sit amet luctus venenatis.
+              </p>
+            </div>
+            <div class="review-text border">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit ut
+                aliquam, purus sit amet luctus venenatis, lectus magna fringilla
+                urna, porttitor
+              </p>
+            </div>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <section class="page" id="visitor">
+      <div class="container">
+        <header>
+          <aside>
+            <img src="/images/Logo.png" alt="logo" />
+            <p>Street ARTists</p>
+          </aside>
+          <a href="#auctionPage">
+            <img src="./images/ant-design_home-filled.png" alt="" />
+          </a>
+        </header>
+        <div class="settings-menu" id="settingsMenu">
+          <form>
+            <header>
+              <h3>Filter By</h3>
+              <button id="closeFilter">
+                <img src="./images/closeFilter.png" alt="" />
+              </button>
+            </header>
+            <main>
+              <div class="input-container">
+                <label for="title"><p>By Item Title</p></label>
+                <input
+                  type="text"
+                  name="title"
+                  id="titleFilter"
+                  placeholder="Title"
+                />
+              </div>
+              <div class="input-container">
+                <label for="artist"><p>By Artist</p></label>
+                <select name="artist" id="artistFilter"></select>
+              </div>
+              <div class="input-container">
+                <p>By Price</p>
+                <div class="min-max-container">
+                  <div class="price-container">
+                    <label for="min">Min: </label>
+                    <input type="text" name="min" id="minPrice" />
+                  </div>
+                  <div class="price-container">
+                    <label for="max">Max: </label>
+                    <input type="text" name="max" id="maxPrice" />
+                  </div>
+                </div>
+              </div>
+              <div class="input-container">
+                <label for="type"><p>By Type</p></label>
+                <select name="type" id="typeFilter"></select>
+              </div>
+            </main>
+          </form>
+        </div>
+        <main id="visitorCards"></main>
+        <footer>
+          <button id="settingsButton">
+            <img src="./images/Settings-button.png" alt="settings icon" />
+          </button>
+        </footer>
+      </div>
+    </section>
+
+    <section class="page" id="artistPage">
+      <header class="secondary-header">
+        <aside>
+          <img src="/images/Logo.png" alt="logo" />
+          <p class="artist-name" id="artistName"></p>
+        </aside>
+        <button class="menuBtn">
+          <img src="./images/menu.png" alt="" />
+        </button>
+      </header>
+      <div class="hamburger-menu hidden">
+        <ul>
+          <li><a href="#artistPage">Home</a></li>
+          <li><a href="#itemsPage">Items</a></li>
+          <li><a href="#auctionPage">Auction</a></li>
+        </ul>
+      </div>
+      <main>
+        <div class="container">
+          <div class="stats-container">
+            <div class="stats-card-container">
+              <div class="stats-card">
+                <p>Total Items Sold</p>
+                <h1 id="soldItems"></h1>
+              </div>
+              <div class="stats-card">
+                <p>Total Income</p>
+                <h1 id="totalIncome"></h1>
+              </div>
+            </div>
+            <div class="live-auction-price">
+              <p>Live Auctioning Item</p>
+              <h1 id="auctionedItemsPrice"></h1>
+              <p>current bid</p>
+            </div>
+          </div>
+        </div>
+        <div class="btns">
+          <p>Display my income for last</p>
+          <div class="buttons-for-days-filter">
+            <button id="daysBtn">7 days</button>
+            <button id="daysBtn">14 days</button>
+            <button class="active" id="daysBtn">30 days</button>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="myChart"></canvas>
+        </div>
+      </main>
+    </section>
+
+    <section class="page" id="itemsPage">
+      <header class="secondary-header">
+        <aside>
+          <img src="/images/Logo.png" alt="logo" />
+          <p class="artist-name" id="artistName"></p>
+        </aside>
+        <button class="menuBtn" id="menuBtn">
+          <img src="./images/menu.png" alt="" />
+        </button>
+      </header>
+      <div class="hamburger-menu hidden">
+        <ul>
+          <li><a class="ham-link" href="#artistPage" id="homeBtn">Home</a></li>
+          <li><a class="ham-link" href="#itemsPage">Items</a></li>
+          <li><a class="ham-link" href="#auctionPage">Auction</a></li>
+        </ul>
+      </div>
+      <div class="add-item-menu" id="itemMenu">
+        <div class="items-filter-header">
+          <h1>Add new Item</h1>
+          <form class="is-published">
+            <label for="checkbox">is Published</label>
+            <input name="checkbox" type="checkbox" id="isPublishedCheckbox" />
+          </form>
+        </div>
+        <form class="item-inputs">
+          <label for="itemTitle">Title</label>
+          <input type="text" name="itemTitle" id="itemTitle" required />
+          <label for="itemDescription">Description</label>
+          <input
+            type="text"
+            name="itemDescription"
+            id="itemDescription"
+            required
+          />
+          <div class="type-price-container">
+            <div class="inside-container">
+              <label for="itemType">Type</label>
+              <input type="text" name="itemType" id="itemType" required />
+            </div>
+            <div class="inside-container">
+              <label for="itemPrice">Price</label>
+              <input type="text" name="itemPrice" id="itemPrice" required />
+            </div>
+          </div>
+          <label for="itemImage">Image URL</label>
+          <input type="text" name="itemImage" id="itemImage" />
+
+          <p class="or">OR</p>
+          <a href="#captureImagePage" id="photoButton" class="photo-button">
+            <img src="./images/take-photo.png" alt="take a photo" />
+            <p>Take a Snapshot</p>
+          </a>
+          <div class="action-buttons">
+            <button class="add-item-btn" id="addItemToItemsList" type="submit">
+              Add New Item
+            </button>
+            <button class="cancel-button" id="cancelButton">Cancel</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="edit-item add-item-menu" id="editMenu">
+        <div class="items-filter-header">
+          <h1>Edit Item</h1>
+          <form class="is-published"></form>
+        </div>
+        <form class="item-inputs">
+          <label for="itemTitle">Title</label>
+          <input type="text" name="itemTitle" id="editItemTitle" required />
+          <label for="itemDescription">Description</label>
+          <input
+            type="text"
+            name="itemDescription"
+            id="editItemDescription"
+            required
+          />
+          <div class="type-price-container">
+            <div class="inside-container">
+              <label for="itemType">Type</label>
+              <input type="text" name="itemType" id="editItemType" required />
+            </div>
+            <div class="inside-container">
+              <label for="itemPrice">Price</label>
+              <input type="text" name="itemPrice" id="editItemPrice" required />
+            </div>
+          </div>
+          <label for="itemImage">Image URL</label>
+          <input type="text" name="itemImage" id="editItemImage" />
+
+          <p class="or">OR</p>
+          <a href="#captureImagePage" id="photoButton" class="photo-button">
+            <img src="./images/take-photo.png" alt="take a photo" />
+            <p>Take a Snapshot</p>
+          </a>
+          <div class="action-buttons">
+            <button class="add-item-btn" id="editItem">Edit</button>
+            <button class="cancel-button" id="cancelEdit">Cancel</button>
+          </div>
+        </form>
+      </div>
+
+      <main>
+        <div class="create-item">
+          <button class="add-item" id="addItemMenuBtn">
+            <p>+ Add new Item</p>
+          </button>
+        </div>
+        <div class="container" id="itemsContainer"></div>
+      </main>
+    </section>
+    <section class="page" id="captureImagePage">
+      <h1>Capture Image Page</h1>
+
+      <video autoplay id="liveStream"></video>
+      <canvas style="display: none" id="screenShotCanvas"></canvas>
+
+      <button id="captureImage">
+        <img src="./images/take-photo.png" alt="take photo" />
+      </button>
+    </section>
+
+    <section class="page" id="auctionPage">
+      <header>
+        <aside>
+          <img src="/images/Logo.png" alt="logo" />
+          <p>Street ARTists</p>
+        </aside>
+        <a href="#landing">
+          <img src="./images/ant-design_home-filled.png" alt="" />
+        </a>
+      </header>
+      <div class="auctioning-item" id="auctioningItem"></div>
+      <div class="time-left" id="timeLeft"></div>
+      <div class="bidding-input">
+        <input id="bidAmount" type="number" placeholder="Place your Bid" />
+        <button id="bidBtn">Bid</button>
+      </div>
+      <h2>Place Your Bids</h2>
+
+      <ul id="results"></ul>
+    </section>
+  </body>
+</html>
